@@ -1,0 +1,23 @@
+--cpu=Cortex-M4.fp.sp
+"register_map_config_gpioandrcc\startup_stm32f407xx.o"
+"register_map_config_gpioandrcc\main.o"
+"register_map_config_gpioandrcc\stm32f4xx_it.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_msp.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_rcc.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_rcc_ex.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_flash.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_flash_ex.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_flash_ramfunc.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_gpio.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_dma_ex.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_dma.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_pwr.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_pwr_ex.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_cortex.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal.o"
+"register_map_config_gpioandrcc\stm32f4xx_hal_exti.o"
+"register_map_config_gpioandrcc\system_stm32f4xx.o"
+--strict --scatter "Register_map_config_GPIOandRCC\Register_map_config_GPIOandRCC.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Register_map_config_GPIOandRCC.map" -o Register_map_config_GPIOandRCC\Register_map_config_GPIOandRCC.axf
